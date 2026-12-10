@@ -85,3 +85,14 @@ textarea { resize: vertical; }
   .contact-details { flex: 1 1 35%; }
 }
 @media (min-width: 1050px) { .hero { gap: 3rem; } .product-card { flex-basis: calc(33.333% - 1rem); } }
+
+/* Touchstone 4: saved favorites and form feedback */
+.favorite-button { margin-top: .35rem; }
+.favorite-button[aria-pressed="true"] { background: var(--sage); color: var(--brown); }
+.favorites-panel { margin: 1.2rem 0 1.5rem; }
+.favorites-panel ul { padding-left: 1.3rem; }
+.secondary-button { background: var(--sage); color: var(--brown); margin-top: .35rem; }
+.secondary-button:hover { background: var(--brown); color: var(--white); }
+.field-error { display: block; min-height: 1.2em; color: #9B2F24; font-size: .9rem; font-weight: 700; }
+input[aria-invalid="true"], textarea[aria-invalid="true"] { border: 2px solid #9B2F24; }
+.form-feedback { padding: .7rem; border-radius: .5rem; background: #F4E8D9; }
